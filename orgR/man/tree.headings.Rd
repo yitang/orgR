@@ -25,4 +25,3 @@ tree structure of org headlines
 \author{
 Yi Tang
 }
-

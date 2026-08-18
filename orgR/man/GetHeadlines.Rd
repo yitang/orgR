@@ -21,4 +21,3 @@ A function to parse org files, will return headlines and associated attributes, 
 \author{
 Yi Tang
 }
-

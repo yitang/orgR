@@ -5,6 +5,7 @@
 ##' @title orgR 
 ##' @author yitang
 ##' @name orgR
-##' @import data.table ggplot2 ggthemes stringr
+##' @import ggplot2 ggthemes stringr
+##' @importFrom data.table := copy data.table is.data.table key rbindlist setDF setDT setkey
 ##' @importFrom lubridate ymd_hm
 NULL

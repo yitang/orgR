@@ -23,4 +23,3 @@ Given a headlines table and headline id, it will return the parent headlines.
 \author{
 Yi Tang
 }
-

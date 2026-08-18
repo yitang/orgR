@@ -4,8 +4,10 @@
 \alias{GetTS}
 \title{function}
 \usage{
-GetTS(str = "a", ts.format = c("<\%Y-\%m-\%d \%a>",
-  "<\%Y-\%m-\%d \%a \%H:\%M>"))
+GetTS(
+  str = "a",
+  ts.format = c("<\%Y-\%m-\%d \%a>", "<\%Y-\%m-\%d \%a \%H:\%M>")
+)
 }
 \arguments{
 \item{str}{content of a .org file}
@@ -24,4 +26,3 @@ lalla details
 \author{
 yitang
 }
-
