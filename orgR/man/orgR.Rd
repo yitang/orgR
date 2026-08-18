@@ -12,4 +12,3 @@ a package to process org file
 \author{
 yitang
 }
-

@@ -21,4 +21,3 @@ scan a org file and return the headlines and associated clock entries
 \author{
 Yi Tang
 }
-
